@@ -9,6 +9,7 @@ import './style.css'
 import Demo4 from '../apidemo/Demo4'
 import Demo3 from '../apidemo/Demo3'
 import Demo2 from '../apidemo/Demo2'
+import DemoLocal from '../storagedemo/DemoLocal'
 export default function NavBar() {
   return (
     <div>    
@@ -41,6 +42,7 @@ export default function NavBar() {
          
           <Route path="/demo3" element={<Demo3/>}/>
             <Route path="/demo4" element={<Demo4/>}/>
+            <Route path="/demolocal" element={<DemoLocal/>} />
         </Routes>
         
     </div>
